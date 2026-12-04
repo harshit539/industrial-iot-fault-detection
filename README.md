@@ -24,3 +24,4 @@ This project classifies machinery operating states (**Normal `0`** vs. **Faulty 
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+```
