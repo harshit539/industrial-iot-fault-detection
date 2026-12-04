@@ -1,5 +1,7 @@
 # Industrial IoT Sensor Fault Detection
 
+Live app: https://iot-sensor-fault-detection.streamlit.app/
+
 This project classifies machinery operating states (**Normal `0`** vs. **Faulty `1`**) using industrial sensor readings (**Vibration**, **Temperature**, and **Pressure**). It also tests how different scikit-learn models behave when Gaussian noise ($\sigma = 0.0, 0.1, 0.2, 0.3$) is added to scaled features, and includes a Streamlit app to test inputs and view results interactively.
 
 ## What This Project Covers
